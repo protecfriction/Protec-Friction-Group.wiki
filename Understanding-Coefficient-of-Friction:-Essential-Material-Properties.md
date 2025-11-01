@@ -1,5 +1,5 @@
 <p><strong><em>Understanding of the Coefficient of Friction of different materials enhances design-related decisions in different sectors as far as automobile to construction products are concerned.</em></strong></p>
-![alt](https://gentcommodity.com/wp-content/uploads/2023/01/img_product_oil_gas.webp)
+
 <p>The friction is very important in our daily life and in engineering. It defines the interaction between objects by their interactions on surfaces. In automobiles brakes, to conveyor belts, knowledge of friction coefficient can be used to predict performance. This value is used to show that there is resistance between two moving or non-moving surfaces. These values are values that engineers use in designing machinery, vehicles and safety equipment.</p>
 <p>The choice of material is reliant on sought after friction properties to be used in a particular application. Gripping projects need high friction whereas smooth movement projects need low friction. The value of the <a href="https://www.protecfriction.com/"><strong>Coefficient of Friction</strong></a> is used in decisions regarding efficiency, safety, and durability in an endless number of applications.</p>
 <p><strong>What Coefficients of Friction Are?</strong></p>
