@@ -2,7 +2,7 @@ The Friction Management System embodies modern thinking in mechanical performanc
 
 ![alt](https://www.protecfriction.com/wp-content/uploads/high-performance-motorcycle-brake-clutch-parts1.jpg)
 
-Such systems improve performance, increase asset longevity, and drastically reduce maintenance costs by intelligently optimising and reducing friction. Let's take a look at [Friction Management Systems](https://www.protecfriction.com/), what they are, and the main advantages they provide in different sectors.
+Such systems improve performance, increase asset longevity, and drastically reduce maintenance costs by intelligently optimising and reducing friction. Let's take a look at [**Friction Management Systems**](https://www.protecfriction.com/), what they are, and the main advantages they provide in different sectors.
 
 **A Basic Overview Of Friction Management Solution**
 
@@ -34,7 +34,7 @@ As an example:
 
 **Lengthened Duration Of Assets**
 
-When it comes to moving parts, [Friction and Shearing](https://www.protecfriction.com/friction-by-design/) is a significant factor in wear and tear. Deterioration, distortion, or catastrophic breakdown of the material occurs over time as a consequence of this. Important assets have a much longer lifespan when friction management is well implemented. 
+When it comes to moving parts, [**Friction and Shearing**](https://www.protecfriction.com/friction-by-design/) is a significant factor in wear and tear. Deterioration, distortion, or catastrophic breakdown of the material occurs over time as a consequence of this. Important assets have a much longer lifespan when friction management is well implemented. 
 
 **Saving Energy and Helping the Environment**
 
