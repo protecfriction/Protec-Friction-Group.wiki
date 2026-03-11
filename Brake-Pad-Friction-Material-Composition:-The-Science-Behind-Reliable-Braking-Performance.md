@@ -69,8 +69,11 @@ Fillers occupy space within the brake pad material while also contributing to sp
 Common filler materials include:
 
 •	Rubber particles
+
 •	Ceramic compounds
+
 •	Barium sulfate
+
 •	Calcium carbonate
 
 In advanced brake pad designs, fillers also help improve vibration control and reduce brake squeal, which enhances overall driving comfort.
@@ -90,7 +93,7 @@ However, organic materials may wear faster under high temperatures or heavy brak
 
 Semi-metallic brake pads contain a significant percentage of metal fibers, such as steel or copper. These materials improve heat conductivity and braking performance.
 
-Many** Disc Brake Pad Manufacturers** use semi-metallic formulas in performance vehicles because they provide strong stopping power and durability.
+Many **Disc Brake Pad Manufacturers** use semi-metallic formulas in performance vehicles because they provide strong stopping power and durability. 
 
 ![alt](https://miro.medium.com/v2/resize:fit:640/format:webp/1*VmUFnnz3mmhd7gBXPE0U8g.jpeg)
 
@@ -128,7 +131,7 @@ In recent years, environmental regulations have influenced the development of ne
 
 As a result, many **Disc Brake Pad Manufacturers** now focus on eco-friendly alternatives. These innovations aim to reduce harmful emissions while maintaining high levels of braking performance.
 
-Modern** Brake Pad Friction Material Composition** increasingly incorporates sustainable materials and low-emission compounds. This shift reflects the automotive industry’s broader commitment to environmental responsibility.
+Modern **Brake Pad Friction Material Composition** increasingly incorporates sustainable materials and low-emission compounds. This shift reflects the automotive industry’s broader commitment to environmental responsibility.
 
 **The Role of Innovation in the Future of Brake Pad Technology**
 
