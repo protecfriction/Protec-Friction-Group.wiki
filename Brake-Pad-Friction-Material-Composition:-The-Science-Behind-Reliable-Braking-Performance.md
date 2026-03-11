@@ -24,7 +24,7 @@ However, achieving consistent braking performance requires carefully engineered 
 
 •	Environmental compliance
 
-To meet these requirements, modern brake pads are made from a complex blend of materials rather than a single substance. **Disc Brake Pad Manufacturers **design these formulations to perform reliably across different driving conditions, including city traffic, highway speeds, and demanding performance environments.
+To meet these requirements, modern brake pads are made from a complex blend of materials rather than a single substance. **Disc Brake Pad Manufacturers** design these formulations to perform reliably across different driving conditions, including city traffic, highway speeds, and demanding performance environments.
 
 **Key Components in Brake Pad Friction Material Composition**
 
@@ -112,15 +112,19 @@ Developing high-quality brake pads requires extensive testing and engineering ex
 Several testing methods help ensure that brake pads meet strict performance standards:
 
 **Dynamometer Testing**
+
 Simulates real-world braking conditions in a controlled environment.
 
 **Thermal Testing**
+
 Evaluates how materials perform under extreme temperatures.
 
 **Noise and Vibration Analysis**
+
 Identifies potential sources of brake squeal or vibration.
 
 **Wear Testing**
+
 Measures durability and longevity over extended use.
 
 Through these rigorous testing processes, manufacturers ensure that each brake pad formula delivers safe and reliable performance.
