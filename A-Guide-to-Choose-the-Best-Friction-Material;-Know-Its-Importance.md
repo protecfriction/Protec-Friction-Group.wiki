@@ -1,6 +1,6 @@
 **_Automotive friction materials are essential for controlling motion, ensuring safety, and enhancing performance across industries. They offer heat resistance, durability, reduced wear, and noise control. Various types suit different applications, helping improve reliability, extend component lifespan, and maintain efficient operation in demanding conditions._** 
 
-![image.png](/protec-friction-group/protecfriction/-/wikis/uploads/029a01f039a820ceebc4c990d16d414f/image.png){width="742" height="600"}
+<img width="800" height="647" alt="image" src="https://github.com/user-attachments/assets/abda095d-97b8-41b3-a49f-c28a05f95b21" />
 
 [**Automotive Friction Lining**](https://www.protecfriction.com/) are specialized substances that are designed to develop and resist motion in applications. This guide explores the importance of using the best friction materials, their types, and the advantages they bring to different applications. 
 
