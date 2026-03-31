@@ -54,4 +54,4 @@ With the right friction material, industries can improve product safety, reliabi
 
 For high-performance vehicles, metallic and semi-metallic friction materials are preferred for their high durability, heat resistance, and ability to handle extreme conditions.
 
-If you need further guidance to choose the perfect friction material, please [**Get in Touch With Us**](https://www.protecfriction.com/contact-us/). shared your requirement with us, and we will get back to you!
+If you need further guidance to choose the perfect friction material, please [**Get in Touch With Us**](https://www.protecfriction.com/contact-us/). Share your requirement with us, and we will get back to you!
