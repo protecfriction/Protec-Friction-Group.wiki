@@ -1,6 +1,6 @@
 **_Industrial friction discs are essential for controlling motion in automotive and industrial systems. Material choice—metallic, non-metallic, or composite—affects durability, heat resistance, and performance. Proper selection, cost analysis, and maintenance ensure efficiency, safety, and long-term reliability across diverse applications._** 
 
-![image.png](uploads/254cf3bb21c8fed414394cfba383a943/image.png){width=300 height=300}
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/8f7d26d1-e1b0-46af-84cf-8bad19fdb790" />
 
 If you are into mechanical engineering or automotive systems, you are probably aware of the importance of the [**Industrial Friction Disc**](https://www.protecfriction.com/industrial-parts/)**.** It plays a crucial role in controlling motion and managing engagement. By understanding the properties of the disc material, professionals can understand and increase the performance of automotive, aerospace, and heavy-duty machinery. 
 
