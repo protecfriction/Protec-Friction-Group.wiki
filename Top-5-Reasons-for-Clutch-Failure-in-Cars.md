@@ -32,4 +32,4 @@ The clutch fails because people do not drive well and do not take care of their 
 
 **Schedule a Clutch Inspection Before It Fails** 
 
-Do not wait until your clutch's completely broken. If you notice things like the clutch slipping, having trouble shifting gears or hearing noises, you should talk to a mechanic. [**Call Now**](tel:+19142443600) to get your vehicle inspected before the problem gets worse. Buy parts and take care of your car to make sure it runs well and is safe to drive. [**Contact Us**](https://www.protecfriction.com/contact-us/) a professional today to keep your car running at its best.
+Do not wait until your clutch's completely broken. If you notice things like the clutch slipping, having trouble shifting gears or hearing noises, you should talk to a mechanic. [**Call Now**](tel:+19142443600) to get your vehicle inspected before the problem gets worse. Buy parts and take care of your car to make sure it runs well and is safe to drive. [**Contact Us**](https://www.protecfriction.com/contact-us/) today to keep your car running at its best.
