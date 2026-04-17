@@ -1,6 +1,6 @@
 **_A friction plate clutch connects and disconnects the engine from the gearbox, enabling smooth gear shifts. It works through friction between plates and key components like the pressure plate and flywheel. Proper maintenance prevents slipping, wear, and damage, ensuring better performance, durability, and control._** 
 
-![image.png](uploads/e1db4adb84e910451047aea77d1a0317/image.png){width=750 height=527}
+<img width="750" height="527" alt="image" src="https://github.com/user-attachments/assets/9f5a6afd-2c65-45e8-a453-ca436dbb02d3" />
 
 A [**Friction Plate Clutch**](https://www.protecfriction.com/industrial-parts/wet-friction-plates/) is an important part of manual transmission cars. It helps the engine connect and disconnect from the gearbox. This happens because of the friction between rotating plates that transfer power from the engine to the wheels. Without it, changing gears would be rough. Might damage the car. 
 
