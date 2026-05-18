@@ -212,7 +212,7 @@ Our solutions support industries seeking:
 
 • Long-term production reliability
 
-We combine engineering expertise with high-performance materials to help businesses optimize industrial operations while maintaining consistent performance standards. [**Call Now**](tel:914-244-3600) for details.
+We combine engineering expertise with high-performance materials to help businesses optimize industrial operations while maintaining consistent performance standards. **Call Now 914-244-3600** for details.
 
 **The Future of Industrial Friction Management**
 
