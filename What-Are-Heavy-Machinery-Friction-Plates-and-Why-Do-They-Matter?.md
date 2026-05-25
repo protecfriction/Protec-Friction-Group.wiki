@@ -1,6 +1,8 @@
 **_Heavy machinery friction plates are essential for smooth power transmission, equipment safety, and operational efficiency. Durable friction plates reduce wear, prevent breakdowns, and improve machinery lifespan in industries like construction, mining, and manufacturing, making them critical components for reliable heavy-duty industrial equipment operation._**
  
+
 <img width="750" height="527" alt="image" src="https://github.com/user-attachments/assets/d172aa2d-e1c5-47f5-a3c7-25c9d86aa568" />
+
 
 In the world of equipment, efficiency and safety depend a lot on reliable components. One of the critical parts is [**Heavy Machinery Friction Plates**](https://www.protecfriction.com/industrial-parts/wet-friction-plates/). These components are designed to manage power transmission, control movement, and reduce wear in heavy-duty equipment used across industries such as construction, mining, shipping and manufacturing.
 
@@ -42,7 +44,7 @@ If heavy machinery friction plates are worn out, they can cause equipment damage
 
 • It needs to be fixed often
 
-Checking the equipment regularly can help find problems early and prevent unexpected breakdowns. This is why it is important to check heavy machinery's friction plates
+Checking the equipment regularly can help find problems early and prevent unexpected breakdowns. This is why it is important to check heavy machinery's friction plates.
 
 **Choosing Good Heavy Machinery Friction Plates**
 
