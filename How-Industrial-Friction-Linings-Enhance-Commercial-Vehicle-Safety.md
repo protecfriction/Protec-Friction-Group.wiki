@@ -12,7 +12,7 @@ Modern friction linings are made to withstand a lot of heat and pressure. They h
 
 **How Advanced Friction Materials Improve Safety**
 
-The quality of the friction materials affects how well the brakes work. The [Best Industrial Friction Lining Materials](https://www.protecfriction.com/) help the brakes stop the vehicle quickly. They also help the brakes work smoothly. This helps the driver control the vehicle.
+The quality of the friction materials affects how well the brakes work. The **[Best Industrial Friction Lining Materials](https://www.protecfriction.com/)** help the brakes stop the vehicle quickly. They also help the brakes work smoothly. This helps the driver control the vehicle.
 
 Good friction linings also help when the driver has to stop. This is very important for vehicles. They often carry loads and travel on highways. If the brakes are good, the driver can stop the vehicle quickly. This helps keep people safe.
 
