@@ -10,7 +10,7 @@ You should also look at what companies the supplier works with. If they work wit
 
 **Focus On The Quality Of The Products**
 
-The quality of the products should always be your priority. High-quality friction discs make your equipment safer. Help it work better. Look for suppliers that follow rules to make sure their products are good. They should also have certificates from the industry for the right [Industrial OEM Disc Brake Components](https://www.protecfriction.com/motorsports/).
+The quality of the products should always be your priority. High-quality friction discs make your equipment safer. Help it work better. Look for suppliers that follow rules to make sure their products are good. They should also have certificates from the industry for the right **[Industrial OEM Disc Brake Components](https://www.protecfriction.com/motorsports/)**.
 
 Good manufacturers test their products a lot to make sure they work well in various conditions. Some companies even make brake parts that are designed to last a long time and work efficiently.
 
