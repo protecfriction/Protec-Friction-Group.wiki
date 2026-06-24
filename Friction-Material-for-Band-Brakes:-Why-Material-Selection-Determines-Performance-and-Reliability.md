@@ -166,4 +166,4 @@ The effectiveness of any band brake system depends heavily on the quality of its
 
 Investing in premium Brake Band Friction Lining solutions can help businesses extend equipment life, reduce downtime, and maintain consistent operational performance. As industries continue to demand greater efficiency and reliability, high-quality friction materials remain a critical component of successful braking systems.
 
-For organizations looking to optimize braking performance and maximize long-term value, Protec Friction Group delivers innovative friction solutions for demanding applications. [**Call Now**](tel:914-244-3600)** 914-244-3600** to speak with our experts, or [**Contact Us Today**](https://www.protecfriction.com/contact-us/) to request a quote and learn more about our solutions.
+For organizations looking to optimize braking performance and maximize long-term value, Protec Friction Group delivers innovative friction solutions for demanding applications. [**Call Now**](tel:914-244-3600) **914-244-3600** to speak with our experts, or [**Contact Us Today**](https://www.protecfriction.com/contact-us/) to request a quote and learn more about our solutions.
