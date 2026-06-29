@@ -184,7 +184,7 @@ At Protec Friction, we specialize in advanced friction technologies designed to 
 
 Our team works closely with manufacturers, engineers, and product designers to develop tailored solutions that meet the unique demands of modern industries.
 
-Whether you're seeking friction control solutions for industrial equipment, precision hinges, or complex mechanical systems, Protec Friction delivers reliable engineering support and innovative technologies that drive results. Ready to get started? **Call Now 914-244-3600** 914-244-3600** to speak with our friction experts or [**Contact Us**](https://www.protecfriction.com/contact-us/) to discuss your project and discover the right solution for your application.
+Whether you're seeking friction control solutions for industrial equipment, precision hinges, or complex mechanical systems, Protec Friction delivers reliable engineering support and innovative technologies that drive results. Ready to get started? **Call Now 914-244-3600** to speak with our friction experts or [**Contact Us**](https://www.protecfriction.com/contact-us/) to discuss your project and discover the right solution for your application.
 
 **Conclusion**
 
