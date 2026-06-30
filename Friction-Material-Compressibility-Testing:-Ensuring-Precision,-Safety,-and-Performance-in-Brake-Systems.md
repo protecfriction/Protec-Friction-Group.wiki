@@ -1,3 +1,7 @@
+<p><span>Protec Friction specializes in advanced friction engineering and testing solutions for industrial and automotive applications. With expertise in <strong>Friction Material Compressibility Testing</strong> and <strong>Compression Testing of Brake Friction Materials</strong>, the company helps manufacturers improve safety, reliability, and brake system performance.</span></p>
+
+<img width="600" height="600" alt="CRKK" src="https://github.com/user-attachments/assets/25f9dee8-7fe7-4cff-9753-6c69c76c38f1" />
+
 <p>In high-performance braking systems, every micron matters. When industrial machines, vehicles, or heavy equipment rely on friction materials to stop safely and consistently, even the smallest material deformation can affect braking efficiency. This is where <a href="https://www.protecfriction.com/"><strong>Friction Material Compressibility Testing</strong></a> becomes essential.</p>
 <p>It is not enough for brake materials to simply generate friction. They must also maintain structural stability under pressure, heat, and repeated load cycles. Compressibility directly influences brake feel, response time, wear patterns, and long-term reliability.</p>
 <p>As industries push for safer, more efficient braking systems, the importance of <a href="https://www.protecfriction.com/carbon-graphite/crkk/"><strong>Compression Testing of Brake Friction Materials</strong></a> continues to grow.</p>
