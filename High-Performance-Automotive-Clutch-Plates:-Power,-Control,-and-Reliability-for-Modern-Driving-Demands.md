@@ -175,7 +175,7 @@ Investing in engineered solutions ensures consistency, safety, and long-term val
 
 Conclusion
 
-High Performance Automotive Clutch Plates are more than just upgraded components—they are essential for anyone pushing the limits of engine capability, driving demand, or operational reliability. **[Call Now](tel:+19142443600)** to explore high-performance clutch solutions for your vehicle or application.
+High Performance Automotive Clutch Plates are more than just upgraded components—they are essential for anyone pushing the limits of engine capability, driving demand, or operational reliability. **Call Now (+1 914-244-3600)** to explore high-performance clutch solutions for your vehicle or application.
 
 When paired with High Performance Clutch Kits, they deliver a complete system upgrade that improves control, durability, and driving confidence. **[Contact Us](https://www.protecfriction.com/contact-us/)** today to discuss your clutch system requirements and find the right performance solution.
 
