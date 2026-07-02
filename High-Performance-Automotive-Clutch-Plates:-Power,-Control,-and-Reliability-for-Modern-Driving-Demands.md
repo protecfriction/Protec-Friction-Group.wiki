@@ -4,7 +4,7 @@
 
 In today’s automotive world, performance is no longer just about horsepower. It’s about how effectively that power reaches the wheels. Engines can produce impressive output, but without a reliable clutch system, all that potential gets lost in heat, slip, and inefficiency.
 
-This is where **[High Performance Automotive Clutch Plates](https://www.protecfriction.com/)** make a real difference.
+This is where *[High Performance Automotive Clutch Plates](https://www.protecfriction.com/)* make a real difference.
 
 They sit quietly inside the drivetrain, but their job is anything but simple—they control how power is engaged, transferred, and sustained under pressure. Whether it’s aggressive driving, commercial use, or motorsport-level demand, the clutch system is constantly under stress.
 And when stock components reach their limit, performance-grade solutions step in.
