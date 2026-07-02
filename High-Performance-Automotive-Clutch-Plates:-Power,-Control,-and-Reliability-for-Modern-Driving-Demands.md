@@ -87,7 +87,7 @@ In each case, the goal is the same—reliable power transfer without compromise.
 
 High Performance Clutch Kits: A Complete System Upgrade
 
-Upgrading only one component of a clutch system often delivers limited results. That’s why many applications rely on [**High Performance Clutch Kits](https://www.protecfriction.com/industrial-parts/oilfield-woven-molded-brake-blocks/)** instead of individual parts.
+Upgrading only one component of a clutch system often delivers limited results. That’s why many applications rely on **[High Performance Clutch Kits](https://www.protecfriction.com/industrial-parts/oilfield-woven-molded-brake-blocks/)** instead of individual parts.
 These kits typically include:
 
 * High-Performance Clutch Plates
