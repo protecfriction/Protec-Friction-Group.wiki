@@ -30,4 +30,4 @@ If you notice that your clutch is wearing out, you can avoid problems and expens
 
 Do not wait until your clutch is completely broken before you do something about it. If you have noticed any of these signs, you should talk to a trusted mechanic who can check your clutch. If you replace the worn parts at the right time, you will be able to drive safely and comfortably, and you will not have to spend as much money on repairs.
 
-Whether you need expert advice or high-performance friction materials for brakes and clutches, our team is here to help. [**Contact Us**](https://www.protecfriction.com/contact-us/) to discuss your requirements or **Call Now tel:914-244-3600** to find the right solution for your application.
+Whether you need expert advice or high-performance friction materials for brakes and clutches, our team is here to help. [**Contact Us**](https://www.protecfriction.com/contact-us/) to discuss your requirements or **Call Now 914-244-3600** to find the right solution for your application.
