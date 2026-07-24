@@ -1,6 +1,6 @@
 **_Choosing the right industrial friction clutch manufacturer ensures reliable performance, longer equipment life, and lower maintenance costs. Evaluate product quality, engineering expertise, industry experience, technical support, certifications, delivery, and overall value to select a supplier that supports your business's long-term success._**
 
-<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/ade1541a-511f-427c-ad90-2f65d84bae97" />
+<img width="750" height="527" alt="image" src="https://github.com/user-attachments/assets/1ae106e6-9063-4846-92e3-3bce2b7ff011" />
 
 Selecting the [**Industrial Friction Clutch**](https://www.protecfriction.com/industrial-parts/) supplier is a big decision for businesses that need their machines to work well and last a long time. The quality of your friction clutch directly affects how much work you can do, how long your equipment lasts and how much you spend on maintenance. Whether you are in manufacturing, mining, agriculture, or material handling, working with a trusted manufacturer means you get products that meet your needs.
 
