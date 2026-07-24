@@ -1,3 +1,5 @@
+
+***
 **_Choosing the right industrial friction clutch manufacturer ensures reliable performance, longer equipment life, and lower maintenance costs. Evaluate product quality, engineering expertise, industry experience, technical support, certifications, delivery, and overall value to select a supplier that supports your business's long-term success._**
 
 <img width="750" height="527" alt="image" src="https://github.com/user-attachments/assets/1ae106e6-9063-4846-92e3-3bce2b7ff011" />
@@ -32,4 +34,4 @@ Choosing the manufacturer takes time and research. You need to think about the q
 
 **Get Expert Industrial Friction Clutch Support**
 
-Looking for industrial friction clutch solutions for your business? Work with a manufacturer that makes products offers good technical support and has reliable industrial friction clutches. [**Call Now**](tel:914-244-3600)** 914-244-3600** to discuss your requirements and find the right solution for your business. [**Contact Us Today**](https://www.protecfriction.com/contact-us/) to get started.
+Looking for industrial friction clutch solutions for your business? Work with a manufacturer that makes products offers good technical support and has reliable industrial friction clutches. **Call Now 914-244-3600** to discuss your requirements and find the right solution for your business. [**Contact Us Today**](https://www.protecfriction.com/contact-us/) to get started.
