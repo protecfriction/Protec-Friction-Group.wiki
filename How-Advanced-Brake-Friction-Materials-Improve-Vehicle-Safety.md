@@ -12,7 +12,7 @@ The materials used in brakes are made with a mix of things like fibres, binders 
 
 These new materials also help reduce brake fade, which's when the brakes do not work as well after using them a lot. This helps drivers stay in control of their vehicle in tough situations. They also make the brakes quieter and produce less dust, which makes the vehicle work better and need less maintenance.
 
-**Enhancing SafetyTthrough Better Performance**
+**Enhancing Safety Through Better Performance**
 
 One of the things about modern brakes is that they work well in all kinds of weather and road conditions. Whether you are driving on roads, steep hills or in heavy traffic, good brake materials help you stop safely.
 
