@@ -1,7 +1,7 @@
 **_Clutch friction plates are vital for efficient torque transmission and smooth gear shifting across automotive, industrial, and agricultural applications. Their design enhances precision, wear resistance, and heat dissipation, ensuring reliable performance, durability, and operational safety in various mechanical systems and heavy-duty equipment._**
 
  
-![alt](<img width="768" height="511" alt="image" src="https://github.com/user-attachments/assets/688567a9-8223-4a21-9932-134ca09219aa" />)
+![alt](https://www.protecfriction.com/wp-content/uploads/2026/01/motorsports-8-768x511.webp)
 
 
 A clutch friction plate is a crucial part of all mechanical systems. It offers an essential function by transmitting the torque to the drivetrain. By understanding the different types and features, industries can make the most of the [**Friction Plate Manufacturing Process**](https://www.protecfriction.com/).
