@@ -1,6 +1,6 @@
 **_Manufacturers can reduce costs and improve efficiency through automation by lowering labour expenses, increasing productivity, minimising errors and material waste, reducing downtime, improving workplace safety, and scaling operations more easily. Robotic systems help create smarter, more reliable, and cost-effective manufacturing processes overall._**
 
-[text](https://www.protecfriction.com/wp-content/uploads/2025/12/friction-materials-768x617.webp) 
+![alt](https://www.protecfriction.com/wp-content/uploads/2025/12/friction-materials-768x617.webp)
 
 Manufacturers these days have to deal with a lot of pressure to be more productive while keeping their costs in check. As the cost of labour, energy and materials keeps going up, automation has become a way to get more work done with less effort. Using [**Robotic Automation Solutions**](https://www.protecfriction.com/) can make processes more efficient, improve the quality of products and help manufacturers save money without sacrificing quality.
 
