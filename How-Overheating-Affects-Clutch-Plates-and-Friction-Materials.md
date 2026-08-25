@@ -1,6 +1,6 @@
 **_Excessive heat can damage clutch plates and friction materials, causing glazing, cracking, slipping, shaking, shifting problems, and premature wear. Avoid clutch abuse, use proper driving techniques, inspect components regularly, and address overheating symptoms promptly to prevent costly repairs and maintain reliable vehicle performance._**
 
-[text](https://www.protecfriction.com/wp-content/uploads/2025/11/wet-friction-plates-parts-1.webp)
+![alt](https://www.protecfriction.com/wp-content/uploads/2025/11/wet-friction-plates-parts-1.webp)
 
 A vehicle’s clutch system is very important for moving power from the engine to the transmission in a way.. Too much heat can really hurt how well it works and how long it lasts. Knowing how heat affects the [**Clutch Plate and Friction Plate**](https://www.protecfriction.com/) can help car owners spot problems early and avoid costly fixes. Heat can change the friction material, make it less sticky and eventually lead to the clutch not working at all.
 
