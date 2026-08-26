@@ -4,7 +4,7 @@
 <img width="600" height="401" alt="image" src="https://github.com/user-attachments/assets/1260f16b-e12e-49ac-9f6a-1214c1d3bd8a" />
 
 
-Heavy-duty trucks work in situations carrying big loads on highways, city streets and tough places. Safe control of these trucks depends on brakes. A good [**Class 7 Truck Brake Lining **](https://www.protecfriction.com/)is made to offer friction, strong stopping power and long life, making it a key part of the truck's brakes.
+Heavy-duty trucks work in situations carrying big loads on highways, city streets and tough places. Safe control of these trucks depends on brakes. A good [**Class 7 Truck Brake Lining**](https://www.protecfriction.com/)is made to offer friction, strong stopping power and long life, making it a key part of the truck's brakes.
 
 **Built for Heavy-Duty Uses**
 
