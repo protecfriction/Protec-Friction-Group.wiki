@@ -12,7 +12,7 @@ Ask brake lining materials suppliers about their manufacturing processes, qualit
 
 **Consider the Right Material for Your Application**
 
-Vehicles and machinery need different kinds of brake lining materials. Heavy‑duty equipment may need brake lining materials that can handle loads and repeated braking. Other applications may focus on engagement and low noise. In some systems [**Woven Brake Lining Material **](https://www.protecfriction.com/friction-material-type/woven/)gives flexibility, durability and steady friction performance.
+Vehicles and machinery need different kinds of brake lining materials. Heavy‑duty equipment may need brake lining materials that can handle loads and repeated braking. Other applications may focus on engagement and low noise. In some systems [**Woven Brake Lining Material**](https://www.protecfriction.com/friction-material-type/woven/)gives flexibility, durability and steady friction performance.
 
 Understanding the temperature ranges, load requirements, braking frequency, and environmental conditions of each application helps narrow down the brake lining materials. Discuss these needs with each brake lining materials supplier before making a purchase.
 
