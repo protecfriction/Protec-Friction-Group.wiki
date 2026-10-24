@@ -46,7 +46,7 @@ Choosing the right components requires balancing performance, durability, operat
 
 **Get Expert Component Selection Advice**
 
-Need help selecting components for your industrial application? [**Contact an Experienced Industrial Friction-Product Supplier**](https://www.protecfriction.com/contact-us/) to discuss your equipment specifications, operating requirements, and maintenance goals. Request technical recommendations to identify a dependable solution for your machinery. [**Call Now**](tel:914-244-3600) (914-244-3600) to find the right components for your industrial needs!
+Need help selecting components for your industrial application? [**Contact an Experienced Industrial Friction-Product Supplier**](https://www.protecfriction.com/contact-us/) to discuss your equipment specifications, operating requirements, and maintenance goals. Request technical recommendations to identify a dependable solution for your machinery. [**Call Now**](tel:914-244-3600) **(914-244-3600)** to find the right components for your industrial needs!
 
 **Conclusion**
 
