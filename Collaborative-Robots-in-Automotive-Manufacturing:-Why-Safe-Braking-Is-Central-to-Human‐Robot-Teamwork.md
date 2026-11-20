@@ -10,7 +10,7 @@ But working safely alongside people places unique demands on a cobot's mechanica
 
 ProTec's guide to brake systems for robots explains that industrial robots are widely used in tasks such as welding, assembly and packaging, and that they assemble vehicles.
 
-[**Collaborative Robots in Automotive Industry **](https://www.protecfriction.com/product-development/)work differently. Because they share space with people, safety must be built into the robot itself. ProTec describes cobot braking as "safety-critical," with brake systems that ensure immediate stopping capability and support human safety compliance.
+[**Collaborative Robots in Automotive Industry**](https://www.protecfriction.com/product-development/)work differently. Because they share space with people, safety must be built into the robot itself. ProTec describes cobot braking as "safety-critical," with brake systems that ensure immediate stopping capability and support human safety compliance.
 
 **Where Robots Work in Manufacturing**
 
