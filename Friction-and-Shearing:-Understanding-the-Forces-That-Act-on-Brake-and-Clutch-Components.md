@@ -93,6 +93,7 @@ Friction and shearing are two sides of the same interaction. Every bit of grip a
 If your brakes or clutches are suffering from delamination, cracking or rivet failure, or you are designing a high-load friction system from scratch, ProTec's engineers can help you balance friction, shear strength and attachment.
 
 **• Call:** **+1 914-244-3600**
+
 **• Email:** **answers@protecfriction.com**
 
 **• Corporate Office:** 827 State Route 82, Suite 10-226, Hopewell Junction, NY 12533, USA
