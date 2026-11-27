@@ -98,6 +98,7 @@ OEM parts are made by the original manufacturer, ensuring precise fit and perfor
 Choosing the right clutch facing is essential for smooth operation, durability and long-term performance. Whether you need custom friction materials or specialized clutch components, ProTec offers engineered solutions tailored to your application requirements. Connect with ProTec's team to discuss your project and find the right friction solution.
 
 **• Call:** **+1 914-244-3600**
+
 **• Email:** **answers@protecfriction.com**
 
 **• Corporate Office:** 827 State Route 82, Suite 10-226, Hopewell Junction, NY 12533, USA
